@@ -29,9 +29,9 @@ Sets up the bullet's initial information and stats after it is fired.
 //Params:
 * bullet: The GameObject representing the bullet that was fired.
 * usedNumberOfProjectiles: Used to reduce the the amount of screen shake when multiple bullets are fired from a single attack.
-* damageM: See [Gun::Attack](https://github.com/System-of-Root/Rounds-Documentation/wiki/_new#attackfloat-charge-bool-forceattack--false-float-damagem--1f-float-recoilm--1f-bool-useammo--truebool).
+* damageM: See [Gun::Attack](https://github.com/System-of-Root/Rounds-Documentation/wiki/Gun-Class#attackfloat-charge-bool-forceattack--false-float-damagem--1f-float-recoilm--1f-bool-useammo--truebool).
 * randomSeed: [0-1] Used to slightly randomize the bullet's initial velocity. This will do nothing if the gun as no spread. 
-* useAmmo: See [Gun::Attack](https://github.com/System-of-Root/Rounds-Documentation/wiki/_new#attackfloat-charge-bool-forceattack--false-float-damagem--1f-float-recoilm--1f-bool-useammo--truebool).
+* useAmmo: See [Gun::Attack](https://github.com/System-of-Root/Rounds-Documentation/wiki/Gun-Class#attackfloat-charge-bool-forceattack--false-float-damagem--1f-float-recoilm--1f-bool-useammo--truebool).
 
 ### IsReady(float readuIn = 0f):bool
 
