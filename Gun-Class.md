@@ -67,3 +67,35 @@ Returns the percent of the gun's cool-down that has been filled. Note: this valu
 ### Start():void
 
 ### Update():void
+
+# Fields:
+
+## Public:
+
+## Internal/Private:
+
+## Unused/Non-functional:
+
+* overheatMultiplier:float
+
+* timeToReachFullMovementMultiplier:float
+
+* smartBounce:int
+
+* bulletPortal:int
+
+* randomBounces: int
+
+* waveMovement:bool
+
+* teleport:bool
+
+* spawnSkelletonSquare:bool
+
+* explodeNearEnemyRange:float
+
+* explodeNearEnemyDamage:float
+
+* hitMovementMultiplier:float
+
+* spreadOfLastBullet:float
